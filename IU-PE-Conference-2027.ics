@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Indiana University//IU PE Conference//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iu-pe-conference-20270616@kelley.iu.edu
+DTSTAMP:20261209T085400Z
+DTSTART:20270616T140000Z
+DTEND:20270616T230000Z
+SUMMARY:Indiana University Private Equity Conference
+LOCATION:300 E. Randolph St.\, 30th Floor\, Chicago\, IL 60601
+DESCRIPTION:Hosted by the Center for Financial Services & Principal Invest
+ ment\, Kelley School of Business.\nRegister: https://indianauniv.ungerboec
+ k.com/prod/emc00/register.aspx?aat=337a70437633416637766f772f4f6a564b35625
+ 93439465666444c544a793037386a3038356634783939673d
+URL:https://indianauniv.ungerboeck.com/prod/emc00/register.aspx?aat=337a70
+ 437633416637766f772f4f6a564b3562593439465666444c544a793037386a303835663478
+ 3939673d
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:IU Private Equity Conference tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
